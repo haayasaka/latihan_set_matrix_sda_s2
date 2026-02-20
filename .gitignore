@@ -1,0 +1,15 @@
+# Abaikan semua file secara default
+*
+
+# Kecualikan (izinkan) direktori agar git tetap bisa masuk ke subfolder
+!*/
+
+# Whitelist: Daftar file yang BOLEH masuk ke Git
+!*.c
+!*.h
+!*.md
+!.gitignore
+
+# Abaikan file sistem dan debug (opsional tapi bagus untuk tetap ada)
+.DS_Store
+*.dSYM/
